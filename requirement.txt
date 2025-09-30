@@ -1,0 +1,11 @@
+numpy==1.24.1
+scipy==1.10.0
+pyDes==2.0.1
+cryptography==39.0.0
+pycryptodome==3.16.0
+opencv-python==4.7.0.68
+PyYAML==6.0
+Pillow==9.4.0
+idna==3.4
+antiorm==1.2.1
+dnspython==1.16.0
